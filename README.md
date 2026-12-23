@@ -34,6 +34,18 @@ Visit the [Releases page](https://github.com/TIG2tiggy/FROSTBOUND/releases) for 
 
 Version 2.0 is an early playable alpha. Animation, terrain collisions, wildlife behaviour, audio, accessibility and long-term stability still require refinement. Cross device compatibility has not been fully verified.
 
+## Known issues
+
+- **Excessive motion blur:** Wolves can become heavily blurred and difficult to see while moving. Temporary workaround: set Motion Blur to 0% in the graphics settings.
+- **Wolf joint and animation issues:** Leg articulation can appear unnatural, with occasional clipping through the wolf's body and incorrect paw placement.
+
+## Planned features
+
+- **Fall damage:** Damage based on the severity of falls.
+- **Dynamic fatigue system:** Fatigue that adapts to different activities and environmental conditions, including climbing, steep slopes, sprinting and prolonged movement.
+
+Additional features will be announced as development progresses. The roadmap is subject to change.
+
 ## Technical details
 
 - Engine: Unity
