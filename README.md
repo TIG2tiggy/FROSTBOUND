@@ -1,8 +1,8 @@
-# 🐺 FROSTBOUND
+# FROSTBOUND
 
 > The wilderness awaits.
 
-FROSTBOUND is an AI-assisted open-world wolf survival game built with Unity. Explore frozen mountains, forests and valleys, survive harsh weather and experience life alongside your pack.
+FROSTBOUND is an AI assisted open world wolf survival game built with Unity. Explore frozen mountains, forests and valleys, survive harsh weather and experience life alongside your pack.
 
 ## Features
 
@@ -25,17 +25,16 @@ Visit the [Releases page](https://github.com/TIG2tiggy/FROSTBOUND/releases) for 
 
 ## Development status
 
-Version 2.0 is an early playable alpha. Animation, terrain collisions, wildlife behaviour, audio, accessibility and long-term stability still require refinement. Cross-device compatibility has not been fully verified.
+Version 2.0 is an early playable alpha. Animation, terrain collisions, wildlife behaviour, audio, accessibility and long-term stability still require refinement. Cross device compatibility has not been fully verified.
 
 ## Technical details
 
 - Engine: Unity
 - Platform: Windows x64
 - Build size: approximately 60 MB
-- Development: AI-assisted
+- Development: AI assisted
 
 ## Feedback
 
 Report bugs and suggestions through [GitHub Issues](https://github.com/TIG2tiggy/FROSTBOUND/issues).
 
-❄️ Explore. Survive. Stay with your pack.
