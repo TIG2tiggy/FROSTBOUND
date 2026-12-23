@@ -36,7 +36,7 @@ Version 2.0 is an early playable alpha. Animation, terrain collisions, wildlife 
 
 ## Known issues
 
-- **Excessive motion blur:** Wolves can become heavily blurred and difficult to see while moving. Temporary workaround: set Motion Blur to 0% in the graphics settings.
+- **Excessive motion blur:** Wolves can become heavily blurred and difficult to see. Temporary workaround: set Motion Blur to 0% in the graphics settings.
 - **Wolf joint and animation issues:** Leg articulation can appear unnatural, with occasional clipping through the wolf's body and incorrect paw placement.
 
 ## Planned features
