@@ -4,6 +4,13 @@
 
 FROSTBOUND is an AI assisted open world wolf survival game built with Unity. Explore frozen mountains, forests and valleys, survive harsh weather and experience life alongside your pack.
 
+## Languages
+
+- Italian (Italiano)
+- English
+
+Switch languages using the IT / EN option on the title screen.
+
 ## Features
 
 - Open-world snowy wilderness
